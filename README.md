@@ -1,122 +1,68 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16161e,50:1f2335,100:414868&height=210&section=header&text=Tucker%20·%20supatuck&fontColor=7aa2f7&fontSize=46&fontAlignY=36&desc=solo%20founder%20·%20building%20Kovu%20%2B%20Honedly&descSize=18&descAlignY=56&animation=fadeIn" alt="header" />
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=640&lines=Solo+founder+building+Kovu+%26+Honedly;A+calm%2C+competent+mod+for+Discord+servers;A+high-protein+meal+%26+fitness+tracker;I+ship+the+whole+stack%2C+pixels+to+production" alt="typing" />
-</a>
-
-<br/>
-
-[![Add Kovu to Discord](https://img.shields.io/badge/Add_Kovu_to_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://kovu.gg/invite)
-[![kovu.gg](https://img.shields.io/badge/🌐_kovu.gg-1a1b26?style=for-the-badge&labelColor=1a1b26)](https://kovu.gg)
-[![honedly.com](https://img.shields.io/badge/🌐_honedly.com-1a1b26?style=for-the-badge&labelColor=1a1b26)](https://honedly.com)
-<img src="https://komarev.com/ghpvc/?username=supatuck&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS" alt="views" />
-
-</div>
-
----
-
-## 🌙 whoami
-
-```ts
-const tucker = {
-  role:     "solo founder — design, code, ship, support",
-  products: {
-    kovu:    "a Discord bot + web dashboard for running communities",
-    honedly: "a high-protein meal & fitness tracker",
-  },
-  surfaces: "Discord, the web, and native iOS & Android",
-  mantra:   "ship small, ship often, measure everything",
-}
-```
-
-- 🧪 I like the unglamorous parts: reliability, polish, and making things _fast_.
-- 🔭 Lately: most of my commits are going into Kovu — new modules, the dashboard, and keeping [status.kovu.gg](https://status.kovu.gg) green.
-- 💬 Ask me about going from idea → shipped product as a team of one.
-
----
-
-## 🚀 what I'm building
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://kovu.gg"><img src="assets/kovu-home.png" alt="kovu.gg home page: a welcome card Kovu posted in a Discord channel" /></a>
-      <h3 align="center"><a href="https://kovu.gg">Kovu</a></h3>
-      <p align="center"><strong>Your server's calm, competent mod.</strong><br/>A Discord bot and web dashboard for running communities: moderation, automod, logging, tickets, levels, giveaways and more. 66 modules, 110 commands, nine languages, all on Cloudflare.</p>
-      <p align="center">
-        <a href="https://kovu.gg/invite">Add to Discord</a> ·
-        <a href="https://kovu.gg/docs">Docs</a> ·
-        <a href="https://kovu.gg/commands">Commands</a> ·
-        <a href="https://kovu.gg/changelog">Changelog</a>
-      </p>
-      <p align="center">
-        <a href="https://status.kovu.gg"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus.kovu.gg%2Fapi%2Fstatus&style=flat-square&labelColor=1a1b26&color=7aa2f7&query=%24.overall.title&label=status" alt="Kovu status" /></a>
-        <a href="https://status.kovu.gg"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus.kovu.gg%2Fapi%2Fstatus&style=flat-square&labelColor=1a1b26&color=7aa2f7&query=%24.components%5B0%5D.uptime90&suffix=%25&label=bot%20uptime%2090d" alt="Kovu bot 90-day uptime" /></a>
-        <a href="https://status.kovu.gg"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus.kovu.gg%2Fapi%2Fstatus&style=flat-square&labelColor=1a1b26&color=7aa2f7&query=%24.components%5B1%5D.uptime90&suffix=%25&label=api%20uptime%2090d" alt="Kovu API 90-day uptime" /></a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://honedly.com"><img src="assets/honedly-home.png" alt="honedly.com home page: a dashboard with protein, readiness and sleep for the week" /></a>
-      <h3 align="center"><a href="https://honedly.com">Honedly</a></h3>
-      <p align="center"><strong>Train, eat, recover.</strong><br/>A high-protein meal &amp; fitness tracker that reads your whole week (sleep, training load, mood, meals) and tells you what to do next. On the web and native iOS &amp; Android, and it works offline.</p>
-      <p align="center">
-        <a href="https://honedly.com">honedly.com</a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧰 stack
-
-<div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1b26?style=for-the-badge&logo=typescript&logoColor=7aa2f7)
-![React](https://img.shields.io/badge/React-1a1b26?style=for-the-badge&logo=react&logoColor=7dcfff)
-![Vite](https://img.shields.io/badge/Vite-1a1b26?style=for-the-badge&logo=vite&logoColor=bb9af7)
-![Tailwind](https://img.shields.io/badge/Tailwind-1a1b26?style=for-the-badge&logo=tailwindcss&logoColor=7dcfff)
-![Hono](https://img.shields.io/badge/Hono-1a1b26?style=for-the-badge&logo=hono&logoColor=ff9e64)
-<br/>
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-1a1b26?style=for-the-badge&logo=cloudflareworkers&logoColor=ff9e64)
-![D1 · SQLite](https://img.shields.io/badge/D1_·_SQLite-1a1b26?style=for-the-badge&logo=sqlite&logoColor=7aa2f7)
-![Drizzle](https://img.shields.io/badge/Drizzle-1a1b26?style=for-the-badge&logo=drizzle&logoColor=9ece6a)
-![Swift](https://img.shields.io/badge/Swift-1a1b26?style=for-the-badge&logo=swift&logoColor=ff9e64)
-![Kotlin](https://img.shields.io/badge/Kotlin-1a1b26?style=for-the-badge&logo=kotlin&logoColor=bb9af7)
-
-</div>
-
----
-
-## 📊 the numbers
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=supatuck&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&icon_color=7aa2f7&title_color=bb9af7" alt="stats" />
-<img height="170" src="https://streak-stats.demolab.com?user=supatuck&theme=tokyonight&hide_border=true" alt="streak" />
-
-</div>
-
----
-
-## 🐍 contribution snake
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supatuck/supatuck/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/supatuck/supatuck/output/github-contribution-grid-snake.svg" />
-  <img alt="snake eating the contribution graph" src="https://raw.githubusercontent.com/supatuck/supatuck/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="supatuck">
 </picture>
 
-</div>
+I design, build, and support two products on my own: [Kovu](https://kovu.gg), a bot for Discord servers, and [Honedly](https://honedly.com), a tracker for food and training.
 
----
+<br>
 
-<div align="center">
+<a href="https://kovu.gg">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/kovu-home-dark.png">
+    <img src="assets/kovu-home-light.png" width="100%" alt="The Kovu home page, with Kovu welcoming a new member and removing a scam link in a Discord channel">
+  </picture>
+</a>
 
-<sub>🌙 themed with <a href="https://github.com/anuraghazra/github-readme-stats">tokyonight</a> · built between commits on <a href="https://kovu.gg">Kovu</a> &amp; <a href="https://honedly.com">Honedly</a></sub>
+### Kovu
 
-</div>
+**Your server's calm, competent mod.** A Discord bot and web dashboard for moderation, automod, logging, tickets, levels, giveaways, and more. 66 modules, 110 commands, 17 languages, all on Cloudflare.
+
+[Add to Discord](https://kovu.gg/invite) &nbsp;&nbsp; [Docs](https://kovu.gg/docs) &nbsp;&nbsp; [Commands](https://kovu.gg/commands) &nbsp;&nbsp; [Changelog](https://kovu.gg/changelog)
+
+<a href="https://status.kovu.gg"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus.kovu.gg%2Fapi%2Fstatus&query=%24.overall.title&label=status&style=flat-square&labelColor=17765a&color=b9b3f2" alt="Kovu status"></a> <a href="https://status.kovu.gg"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus.kovu.gg%2Fapi%2Fstatus&query=%24.components%5B0%5D.uptime90&suffix=%25&label=bot%2C%2090%20days&style=flat-square&labelColor=17765a&color=b9b3f2" alt="Kovu bot uptime over 90 days"></a> <a href="https://status.kovu.gg"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fstatus.kovu.gg%2Fapi%2Fstatus&query=%24.components%5B1%5D.uptime90&suffix=%25&label=slash%20commands%2C%2090%20days&style=flat-square&labelColor=17765a&color=b9b3f2" alt="Kovu slash command uptime over 90 days"></a>
+
+<br>
+
+<a href="https://honedly.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/honedly-home-dark.png">
+    <img src="assets/honedly-home-light.png" width="100%" alt="The Honedly home page, with a dashboard showing protein, readiness, and sleep for the week">
+  </picture>
+</a>
+
+### Honedly
+
+**Train, eat, recover.** A high-protein meal and fitness tracker that reads your whole week of sleep, training, mood, and meals, then tells you what to do next. On the web, with native apps for iOS and Android.
+
+[honedly.com](https://honedly.com)
+
+<br>
+
+### Smaller things
+
+**[Tinypad](https://github.com/supatuck/Tinypad)** is a Windows 11-style notepad in Rust and plain Win32. One file of about 330 KB, no framework, no telemetry.
+
+**[homelab](https://github.com/supatuck/homelab)** is a cleaned-up template of my own Docker Compose stack: about 60 containers on one Linux box, with single sign-on, monitoring, and backups.
+
+### What I work with
+
+TypeScript, React, and Hono on Cloudflare Workers and D1. Swift and Kotlin for the mobile apps.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=supatuck&show_icons=true&hide_rank=true&custom_title=supatuck+on+GitHub&hide=stars&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=cbc6ff&text_color=9198a1&icon_color=2f9e7b">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=supatuck&show_icons=true&hide_rank=true&custom_title=supatuck+on+GitHub&hide=stars&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=17765a&text_color=59636e&icon_color=8b82dc" alt="GitHub stats for supatuck">
+</picture> <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=supatuck&hide_border=true&background=00000000&stroke=3d444d&ring=2f9e7b&fire=cbc6ff&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=cbc6ff&sideLabels=9198a1&dates=9198a1">
+  <img height="165" src="https://streak-stats.demolab.com?user=supatuck&hide_border=true&background=00000000&stroke=d1d9e0&ring=17765a&fire=8b82dc&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=17765a&sideLabels=59636e&dates=59636e" alt="GitHub contribution streak for supatuck">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/supatuck/supatuck/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/supatuck/supatuck/output/github-contribution-grid-snake.svg">
+  <img src="https://raw.githubusercontent.com/supatuck/supatuck/output/github-contribution-grid-snake.svg" width="100%" alt="A snake eating the squares of my GitHub contribution graph">
+</picture>
+
+<img src="https://komarev.com/ghpvc/?username=supatuck&style=flat-square&color=17765a&label=profile+views" alt="Profile views">
